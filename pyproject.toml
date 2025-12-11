@@ -1,0 +1,26 @@
+[tool.poetry]
+name = "nvd-scanner"
+version = "0.1.0"
+description = ""
+authors = ["Your Name <you@example.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+pydantic = "^2.12.5"
+aiohttp = "^3.13.2"
+tabulate2 = "^1.10.2"
+sqlalchemy = {extras = ["asyncio"], version = "^2.0.45"}
+packageurl-python = "^0.17.6"
+cpe = "^1.3.1"
+aiosqlite = "^0.21.0"
+tqdm = "^4.67.1"
+
+
+[tool.poetry.group.dev.dependencies]
+mypy = "^1.19.0"
+ruff = "^0.14.8"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
